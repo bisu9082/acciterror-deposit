@@ -1,0 +1,198 @@
+{
+  "claims": {
+    "cut_absolute_row": {
+      "detail": "absolute row of the cut = 96445 (expected 96445)",
+      "holds": true
+    },
+    "cut_first_dropped": {
+      "detail": "first row never read = eventid 201006110005",
+      "holds": true
+    },
+    "cut_last_included": {
+      "detail": "last row read = eventid 201005110007, absolute row 96445",
+      "holds": true
+    },
+    "early_window_complete": {
+      "detail": "release 185 vs matrix's GTD portion 185 (expected 185 each)",
+      "holds": true
+    },
+    "manual_row_count": {
+      "detail": "trailing rows = 13 (expected 13)",
+      "holds": true
+    },
+    "manual_rows_absent_from_chemical_subset": {
+      "detail": "0 of 13 resolve to a chemical row (expected 0)",
+      "holds": true
+    },
+    "matrix_row_count": {
+      "detail": "matrix rows = 203 (expected 203)",
+      "holds": true
+    },
+    "never_read_all_2010_plus": {
+      "detail": "earliest year among them = 2010",
+      "holds": true
+    },
+    "never_read_count": {
+      "detail": "chemical rows never read = 157 (expected 157)",
+      "holds": true
+    },
+    "no_1429_fatality_row": {
+      "detail": "rows with nkill == 1429 = 0 (expected 0)",
+      "holds": true
+    },
+    "no_syrian_state_force_anywhere": {
+      "detail": "rows naming a Syrian state force, any weapon type = 0 (expected 0; the source applies a non-state criterion)",
+      "holds": true
+    },
+    "no_uk_2018_chemical_row": {
+      "detail": "United Kingdom chemical rows in 2018 = 0 (expected 0)",
+      "holds": true
+    },
+    "ordered_sequence_equality": {
+      "detail": "190 vs 190 on (year, country, nkill, nwound): 0 mismatches",
+      "holds": true
+    },
+    "partial_2010": {
+      "detail": "2010: release has 8 chemical rows, the matrix holds the first 5 of them; nothing but file position separates the 3 that were dropped",
+      "holds": true
+    },
+    "release_chemical_count": {
+      "detail": "chemical rows in release = 347 (expected 347)",
+      "holds": true
+    }
+  },
+  "inputs": {
+    "gtd": "/sessions/wonderful-awesome-bell/mnt/claude_research/milmere/data/globalterrorismdb_0522dist.csv",
+    "matrix": {
+      "expected_sha256": "8aeceb3df2ba8e55920dd89b02bb0b267e399e3ac0f18ff1cd98ea15a39ee4b5",
+      "hash_checked": true,
+      "path": "/sessions/wonderful-awesome-bell/mnt/claude_research/acciterror/data/raw_results_fixed.csv",
+      "sha256": "8aeceb3df2ba8e55920dd89b02bb0b267e399e3ac0f18ff1cd98ea15a39ee4b5"
+    }
+  },
+  "observations": {
+    "composite_key_collisions": [
+      {
+        "key": [
+          2006,
+          "iraq",
+          0,
+          4
+        ],
+        "n_rows": 14,
+        "weapon_types": {
+          "Explosives": 13,
+          "Firearms": 1
+        }
+      }
+    ],
+    "first_mismatches": [],
+    "manual_rows": [
+      {
+        "country": "Iraq",
+        "gname": "Al-Qaeda in Iraq",
+        "nkill": 0.0,
+        "nwound": 4.0,
+        "year": 2006
+      },
+      {
+        "country": "Iraq",
+        "gname": "Al-Qaeda in Iraq",
+        "nkill": 2.0,
+        "nwound": 16.0,
+        "year": 2007
+      },
+      {
+        "country": "Iraq",
+        "gname": "Al-Qaeda in Iraq",
+        "nkill": 9.0,
+        "nwound": 148.0,
+        "year": 2007
+      },
+      {
+        "country": "Iraq",
+        "gname": "Al-Qaeda in Iraq",
+        "nkill": 2.0,
+        "nwound": 350.0,
+        "year": 2007
+      },
+      {
+        "country": "Iraq",
+        "gname": "Al-Qaeda in Iraq",
+        "nkill": 5.0,
+        "nwound": 55.0,
+        "year": 2007
+      },
+      {
+        "country": "Syria",
+        "gname": "Syrian Arab Army",
+        "nkill": 1429.0,
+        "nwound": 3600.0,
+        "year": 2013
+      },
+      {
+        "country": "Syria",
+        "gname": "Islamic State of Iraq and the Levant",
+        "nkill": 0.0,
+        "nwound": 35.0,
+        "year": 2015
+      },
+      {
+        "country": "Iraq",
+        "gname": "Islamic State of Iraq and the Levant",
+        "nkill": 0.0,
+        "nwound": 1500.0,
+        "year": 2016
+      },
+      {
+        "country": "Syria",
+        "gname": "Syrian Arab Air Force",
+        "nkill": 92.0,
+        "nwound": 541.0,
+        "year": 2017
+      },
+      {
+        "country": "United Kingdom",
+        "gname": "GRU (Russia)",
+        "nkill": 1.0,
+        "nwound": 4.0,
+        "year": 2018
+      },
+      {
+        "country": "Syria",
+        "gname": "Syrian Arab Army",
+        "nkill": 43.0,
+        "nwound": 500.0,
+        "year": 2018
+      },
+      {
+        "country": "Afghanistan",
+        "gname": "Taliban",
+        "nkill": 5.0,
+        "nwound": 0.0,
+        "year": 2021
+      },
+      {
+        "country": "Afghanistan",
+        "gname": "Taliban",
+        "nkill": 5.0,
+        "nwound": 6.0,
+        "year": 2021
+      }
+    ],
+    "matrix_has_eventid": false,
+    "never_read_by_year": {
+      "2010": 3,
+      "2011": 1,
+      "2012": 15,
+      "2013": 14,
+      "2014": 17,
+      "2015": 23,
+      "2016": 32,
+      "2017": 28,
+      "2018": 11,
+      "2019": 10,
+      "2020": 3
+    }
+  }
+}

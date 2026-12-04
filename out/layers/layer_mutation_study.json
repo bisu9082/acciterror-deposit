@@ -1,0 +1,284 @@
+{
+  "arms": {
+    "arm1_published_before_defect": [
+      {
+        "injection": "control_unmodified",
+        "layer": "none",
+        "note": "negative control: nothing must fire",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L1_truncate_60pct",
+        "layer": "L1",
+        "note": "",
+        "passed": {
+          "A_matrix_internal": false,
+          "B_selection_counts": false,
+          "C_ingest_assertions": false,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L1_drop_middle_third",
+        "layer": "L1",
+        "note": "",
+        "passed": {
+          "A_matrix_internal": false,
+          "B_selection_counts": false,
+          "C_ingest_assertions": false,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L2_screen_becomes_noop",
+        "layer": "L2",
+        "note": "the real defect: a screen that matches nothing",
+        "passed": {
+          "A_matrix_internal": false,
+          "B_selection_counts": false,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L2_invert_a_predicate",
+        "layer": "L2",
+        "note": "",
+        "passed": {
+          "A_matrix_internal": false,
+          "B_selection_counts": false,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L3_outcome_leak",
+        "layer": "L3",
+        "note": "applied at the matrix stage, see mutate_matrix",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L3_constant_column",
+        "layer": "L3",
+        "note": "applied at the matrix stage, see mutate_matrix",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L4_inconsistent_cell",
+        "layer": "L4",
+        "note": "one cell perturbed; recomputation disagrees with the published value",
+        "passed": {
+          "A_matrix_internal": false,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L4_consistent_rows",
+        "layer": "L4",
+        "note": "NEAR MISS: foreign rows added, all quantities republished from the mutated matrix, so the matrix agrees with itself",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": false
+        }
+      },
+      {
+        "injection": "L4_foreign_rows_unpublished",
+        "layer": "L4",
+        "note": "NEAR MISS: foreign rows added, published values left unchanged",
+        "passed": {
+          "A_matrix_internal": false,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": false
+        }
+      }
+    ],
+    "arm2_published_from_defective_run": [
+      {
+        "injection": "control_unmodified",
+        "layer": "none",
+        "note": "negative control: nothing must fire",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L1_truncate_60pct",
+        "layer": "L1",
+        "note": "",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": false,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L1_drop_middle_third",
+        "layer": "L1",
+        "note": "",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": false,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L2_screen_becomes_noop",
+        "layer": "L2",
+        "note": "the real defect: a screen that matches nothing",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L2_invert_a_predicate",
+        "layer": "L2",
+        "note": "",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L3_outcome_leak",
+        "layer": "L3",
+        "note": "applied at the matrix stage, see mutate_matrix",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L3_constant_column",
+        "layer": "L3",
+        "note": "applied at the matrix stage, see mutate_matrix",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L4_inconsistent_cell",
+        "layer": "L4",
+        "note": "one cell perturbed; recomputation disagrees with the published value",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": true
+        }
+      },
+      {
+        "injection": "L4_consistent_rows",
+        "layer": "L4",
+        "note": "NEAR MISS: foreign rows added, all quantities republished from the mutated matrix, so the matrix agrees with itself",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": false
+        }
+      },
+      {
+        "injection": "L4_foreign_rows_unpublished",
+        "layer": "L4",
+        "note": "NEAR MISS: foreign rows added, published values left unchanged",
+        "passed": {
+          "A_matrix_internal": true,
+          "B_selection_counts": true,
+          "C_ingest_assertions": true,
+          "D_provenance_join": false
+        }
+      }
+    ]
+  },
+  "baseline": {
+    "leth_attr": 0.3742,
+    "leth_unattr": 0.137,
+    "lethality": 0.2591,
+    "n": 301,
+    "unattr_share": 0.485
+  },
+  "checks": [
+    {
+      "name": "A_matrix_internal",
+      "span": "L4"
+    },
+    {
+      "name": "B_selection_counts",
+      "span": "L1-L2"
+    },
+    {
+      "name": "C_ingest_assertions",
+      "span": "L0-L1"
+    },
+    {
+      "name": "D_provenance_join",
+      "span": "L0+L4"
+    }
+  ],
+  "layers": {
+    "L0": "source release",
+    "L1": "ingest",
+    "L2": "selection",
+    "L3": "coding",
+    "L4": "matrix",
+    "L5": "estimates",
+    "L6": "report"
+  },
+  "seed": 20261121,
+  "suite": {
+    "check_call_sites": 60,
+    "declared_data_inputs": [
+      [
+        "csv",
+        "../repo/data/mat_coded_public.csv"
+      ],
+      [
+        "stage",
+        "all"
+      ]
+    ],
+    "docstring_claim": true,
+    "file": "verify_manuscript.py",
+    "file_reading_calls": [
+      "read_csv",
+      "open"
+    ],
+    "lines": 375,
+    "n_file_reads": 2
+  }
+}

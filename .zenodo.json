@@ -1,0 +1,37 @@
+{
+  "title": "Verification apparatus, error ledger and source identifiers for \"Measuring what a deposited verification script can detect\"",
+  "upload_type": "dataset",
+  "description": "<p>This deposit supports a methodological article that\naudits the authors' own withdrawn replication deposit. It contains the\nverification apparatus and its fault injections, the pre-registration and\nits amendments, the error ledger recording every error the project made\nand what found it, the census instrument and its results, and the study\npopulation as Global Terrorism Database <code>eventid</code> values\ntogether with a script that regenerates the analysis matrix from a\nreader's own licensed copy of the release.</p>\n\n<p><strong>No GTD field values are reproduced.</strong> The deposit\ncarries identifiers and the authors' own code only. This form was\nconfirmed in writing by START (National Consortium for the Study of\nTerrorism and Responses to Terrorism) on 30 November 2026, in reply to a\nletter setting out three options. A build check\n(<code>code/check_no_gtd_values.py</code>) fails if a release column name\nor a release field value appears anywhere in the deposit, and a second\n(<code>code/freeze_deposit.py</code>) records every file's digest at\npublication so that the version this DOI resolves to stays\nidentifiable.</p>\n\n<p>To reproduce the study population you need your own licensed copy of\n<code>globalterrorismdb_0522dist</code>, obtainable from START at\nhttps://www.start.umd.edu/gtd</p>\n\n<p>START (National Consortium for the Study of Terrorism and Responses to\nTerrorism). (2022). Global Terrorism Database, 1970-2020 [data file].\nhttps://www.start.umd.edu/gtd Copyright University of Maryland 2022.</p>\n\n<p>The license below covers the authors' own materials. The Global\nTerrorism Database itself is obtained from START under its own terms and\nis not redistributed here.</p>",
+  "creators": [
+    {
+      "name": "Kang, Ku",
+      "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea",
+      "orcid": "0000-0001-8739-218X"
+    },
+    {
+      "name": "Cha, Janghyeon",
+      "affiliation": "Korean National Police Agency, Seoul, Republic of Korea",
+      "orcid": "0009-0002-1419-1832"
+    },
+    {
+      "name": "Shin, Myeongsik",
+      "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea",
+      "orcid": "0009-0005-1189-4366"
+    },
+    {
+      "name": "Yoo, Jun",
+      "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea",
+      "orcid": "0009-0002-3156-0134"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "research integrity",
+    "reproducibility",
+    "data deposits",
+    "verification",
+    "mutation testing",
+    "fault injection"
+  ]
+}

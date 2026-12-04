@@ -1,0 +1,185 @@
+{
+  "agent_named": {
+    "lethality_empty": 0.5556,
+    "lethality_populated": 0.25,
+    "populated_n": 292
+  },
+  "clusters": {
+    "country": {
+      "largest": 76,
+      "n_clusters": 58,
+      "n_effective_approx": 10.7
+    },
+    "country x group x 5yr": {
+      "largest": 25,
+      "n_clusters": 148,
+      "n_effective_approx": 40.1
+    }
+  },
+  "definitions": {
+    "+ guncertain1": {
+      "lethality_attributed": 0.4219,
+      "lethality_unattributed": 0.1387,
+      "n_unattributed": 173,
+      "share": 0.5748
+    },
+    "all gname fields": {
+      "lethality_attributed": 0.3742,
+      "lethality_unattributed": 0.137,
+      "n_unattributed": 146,
+      "share": 0.485
+    },
+    "gname only": {
+      "lethality_attributed": 0.3742,
+      "lethality_unattributed": 0.137,
+      "n_unattributed": 146,
+      "share": 0.485
+    }
+  },
+  "input_sha256": "6ee43a5f771737358bd0ec8a43f93912b2832228d2ab604e3e1d56529f478c6a",
+  "n": 301,
+  "permutation": {
+    "country": {
+      "n_perm_used": 20000,
+      "null_sd": 0.098,
+      "observed_diff": 0.2372,
+      "p_permutation": 0.0027
+    },
+    "country x group x 5yr": {
+      "n_perm_used": 20000,
+      "null_sd": 0.0899,
+      "observed_diff": 0.2372,
+      "p_permutation": 0.002
+    }
+  },
+  "seed": 20261121,
+  "stratified": {
+    "chemical in slot 1": {
+      "strata": [
+        {
+          "lethality_attr": 0.75,
+          "lethality_unattr": 0.1765,
+          "n": 53,
+          "stratum": "False"
+        },
+        {
+          "lethality_attr": 0.2605,
+          "lethality_unattr": 0.1318,
+          "n": 248,
+          "stratum": "True"
+        }
+      ],
+      "weighted_mean_diff": 0.207
+    },
+    "country (clusters of 15+)": {
+      "strata": [
+        {
+          "lethality_attr": 0.2703,
+          "lethality_unattr": 0.134,
+          "n": 171,
+          "stratum": "(other)"
+        },
+        {
+          "lethality_attr": 0.5909,
+          "lethality_unattr": 0.125,
+          "n": 76,
+          "stratum": "Afghanistan"
+        },
+        {
+          "lethality_attr": 0.3667,
+          "lethality_unattr": 0.375,
+          "n": 38,
+          "stratum": "Iraq"
+        },
+        {
+          "lethality_attr": 0.1429,
+          "lethality_unattr": 0.0,
+          "n": 16,
+          "stratum": "United States"
+        }
+      ],
+      "weighted_mean_diff": 0.2016
+    },
+    "decade": {
+      "strata": [
+        {
+          "lethality_attr": 0.125,
+          "lethality_unattr": 0.1429,
+          "n": 30,
+          "stratum": "1970"
+        },
+        {
+          "lethality_attr": 0.1111,
+          "lethality_unattr": 0.5,
+          "n": 15,
+          "stratum": "1980"
+        },
+        {
+          "lethality_attr": 0.4211,
+          "lethality_unattr": 0.16,
+          "n": 44,
+          "stratum": "1990"
+        },
+        {
+          "lethality_attr": 0.2222,
+          "lethality_unattr": 0.15,
+          "n": 58,
+          "stratum": "2000"
+        },
+        {
+          "lethality_attr": 0.4444,
+          "lethality_unattr": 0.082,
+          "n": 151,
+          "stratum": "2010"
+        },
+        {
+          "lethality_attr": null,
+          "lethality_unattr": null,
+          "n": 3,
+          "stratum": "2020"
+        }
+      ],
+      "weighted_mean_diff": 0.2149
+    },
+    "era": {
+      "strata": [
+        {
+          "lethality_attr": 0.129,
+          "lethality_unattr": 0.1525,
+          "n": 90,
+          "stratum": "1997-2011"
+        },
+        {
+          "lethality_attr": 0.4943,
+          "lethality_unattr": 0.069,
+          "n": 145,
+          "stratum": "2012-2020"
+        },
+        {
+          "lethality_attr": 0.2973,
+          "lethality_unattr": 0.2414,
+          "n": 66,
+          "stratum": "pre-1997"
+        }
+      ],
+      "weighted_mean_diff": 0.2101
+    },
+    "success": {
+      "strata": [
+        {
+          "lethality_attr": 0.0,
+          "lethality_unattr": 0.0227,
+          "n": 69,
+          "stratum": "0"
+        },
+        {
+          "lethality_attr": 0.4462,
+          "lethality_unattr": 0.1863,
+          "n": 232,
+          "stratum": "1"
+        }
+      ],
+      "weighted_mean_diff": 0.1951
+    }
+  }
+}

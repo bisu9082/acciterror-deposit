@@ -1,0 +1,519 @@
+{
+  "_duplication": [
+    [
+      "v01_agent_class",
+      "v03_acquisition_difficulty",
+      "v01_agent_class and v03_acquisition_difficulty are equivalent"
+    ],
+    [
+      "v01_agent_class",
+      "v04_weaponization_level",
+      "v01_agent_class and v04_weaponization_level are equivalent"
+    ],
+    [
+      "v03_acquisition_difficulty",
+      "v04_weaponization_level",
+      "v03_acquisition_difficulty and v04_weaponization_level are equivalent"
+    ],
+    [
+      "v05_actor_type",
+      "v07_team_coordination",
+      "v05_actor_type determines v07_team_coordination"
+    ],
+    [
+      "v05_actor_type",
+      "v19_state_sponsorship",
+      "v05_actor_type determines v19_state_sponsorship"
+    ],
+    [
+      "v16_group_sophistication",
+      "v17_training_evidence",
+      "v16_group_sophistication determines v17_training_evidence"
+    ],
+    [
+      "v16_group_sophistication",
+      "v19_state_sponsorship",
+      "v16_group_sophistication determines v19_state_sponsorship"
+    ]
+  ],
+  "_substring_rules": {
+    "agent_lbl": [
+      [
+        "sarin",
+        "novichok",
+        "vx",
+        "nerve",
+        "tabun",
+        "soman"
+      ],
+      [
+        "sarin",
+        "novichok",
+        "mustard",
+        "vx"
+      ],
+      [
+        "mustard",
+        "chlorine",
+        "phosgene",
+        "hydrogen cyanide",
+        "cyanide"
+      ]
+    ],
+    "gname": [
+      [
+        "army",
+        "air force",
+        "government",
+        "gru",
+        "military"
+      ],
+      [
+        "al-qaeda in iraq",
+        "islamic state",
+        "syrian arab"
+      ],
+      [
+        "islamic",
+        "jihad",
+        "terror",
+        "political",
+        "liberation",
+        "army",
+        "force",
+        "al-",
+        "hamas",
+        "hezbollah"
+      ]
+    ]
+  },
+  "v01_agent_class": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t3_determined_by": [
+      {
+        "field": "agent_label",
+        "informative_groups": 6,
+        "rows_covered": 202
+      }
+    ],
+    "t4_distinct": 3,
+    "t4_modal_share": 0.9458,
+    "t7_unsupported_name_tokens": [
+      "agent"
+    ]
+  },
+  "v02_delivery_complexity": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t3_determined_by": [
+      {
+        "field": "agent_label",
+        "informative_groups": 6,
+        "rows_covered": 202
+      }
+    ],
+    "t4_distinct": 3,
+    "t4_modal_share": 0.9458,
+    "t7_unsupported_name_tokens": [
+      "delivery",
+      "complexity"
+    ]
+  },
+  "v03_acquisition_difficulty": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t3_determined_by": [
+      {
+        "field": "agent_label",
+        "informative_groups": 6,
+        "rows_covered": 202
+      }
+    ],
+    "t4_distinct": 3,
+    "t4_modal_share": 0.9458,
+    "t7_unsupported_name_tokens": [
+      "acquisition",
+      "difficulty"
+    ]
+  },
+  "v04_weaponization_level": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t3_determined_by": [
+      {
+        "field": "agent_label",
+        "informative_groups": 6,
+        "rows_covered": 202
+      }
+    ],
+    "t4_distinct": 3,
+    "t4_modal_share": 0.9458,
+    "t7_unsupported_name_tokens": [
+      "weaponization"
+    ]
+  },
+  "v05_actor_type": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 4,
+    "t4_modal_share": 0.8276,
+    "t7_unsupported_name_tokens": [
+      "actor"
+    ]
+  },
+  "v06_suicide_operation": {
+    "fields_read": [
+      "suicide"
+    ],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.9507,
+    "t7_unsupported_name_tokens": [
+      "operation"
+    ]
+  },
+  "v07_team_coordination": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.8473,
+    "t7_unsupported_name_tokens": [
+      "team",
+      "coordination"
+    ]
+  },
+  "v08_claimed_responsibility": {
+    "fields_read": [
+      "claimed"
+    ],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.936,
+    "t7_unsupported_name_tokens": [
+      "responsibility"
+    ]
+  },
+  "v09_coordinated_attack": {
+    "fields_read": [
+      "multiple"
+    ],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.8374,
+    "t7_unsupported_name_tokens": [
+      "coordinated"
+    ]
+  },
+  "v10_target_selectivity": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 3,
+    "t4_modal_share": 0.7783,
+    "t7_unsupported_name_tokens": [
+      "target",
+      "selectivity"
+    ]
+  },
+  "v11_operational_complexity": {
+    "fields_read": [
+      "multiple"
+    ],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 4,
+    "t4_modal_share": 0.7044,
+    "t7_unsupported_name_tokens": [
+      "operational",
+      "complexity"
+    ]
+  },
+  "v12_civilian_targeting": {
+    "fields_read": [
+      "targtype1_txt"
+    ],
+    "t1_shared_with_outcome": [],
+    "t2_branch_decides_alone": [
+      null,
+      null
+    ],
+    "t2_branch_fires": [
+      null,
+      null
+    ],
+    "t2_branches": [
+      "'citizen' in tgt_type",
+      "'civilian' in tgt_type"
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.8079,
+    "t7_unsupported_name_tokens": [
+      "civilian"
+    ]
+  },
+  "v13_conflict_zone": {
+    "fields_read": [
+      "country_txt",
+      "iyear",
+      "region_txt"
+    ],
+    "t1_shared_with_outcome": [],
+    "t2_branch_decides_alone": [
+      null,
+      null
+    ],
+    "t2_branch_fires": [
+      null,
+      null
+    ],
+    "t2_branches": [
+      "any((c in country for c in conflict_countries))",
+      "'middle east' in region and year >= 2003"
+    ],
+    "t3_determined_by": [
+      {
+        "field": "country",
+        "informative_groups": 32,
+        "rows_covered": 180
+      }
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.8177,
+    "t7_unsupported_name_tokens": [
+      "conflict",
+      "zone"
+    ]
+  },
+  "v14_region_instability": {
+    "fields_read": [
+      "region_txt"
+    ],
+    "t1_shared_with_outcome": [],
+    "t3_determined_by": [
+      {
+        "field": "country",
+        "informative_groups": 32,
+        "rows_covered": 180
+      }
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.67,
+    "t7_unsupported_name_tokens": [
+      "instability"
+    ]
+  },
+  "v15_campaign_attacks": {
+    "fields_read": [
+      "gname"
+    ],
+    "t1_shared_with_outcome": [],
+    "t3_determined_by": [
+      {
+        "field": "agent_label",
+        "informative_groups": 6,
+        "rows_covered": 202
+      },
+      {
+        "field": "gname",
+        "informative_groups": 17,
+        "rows_covered": 171
+      }
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.9507,
+    "t7_unsupported_name_tokens": [
+      "campaign"
+    ]
+  },
+  "v16_group_sophistication": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t3_determined_by": [
+      {
+        "field": "year",
+        "informative_groups": 34,
+        "rows_covered": 196
+      },
+      {
+        "field": "gname",
+        "informative_groups": 17,
+        "rows_covered": 171
+      }
+    ],
+    "t4_distinct": 3,
+    "t4_modal_share": 0.9704,
+    "t7_unsupported_name_tokens": [
+      "group",
+      "sophistication"
+    ]
+  },
+  "v17_training_evidence": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t2_branch_decides_alone": [
+      null,
+      6
+    ],
+    "t2_branch_fires": [
+      null,
+      6
+    ],
+    "t2_branches": [
+      "grp_soph >= 2",
+      "actor_type >= 2 and agent_class >= 1"
+    ],
+    "t3_determined_by": [
+      {
+        "field": "year",
+        "informative_groups": 34,
+        "rows_covered": 196
+      },
+      {
+        "field": "gname",
+        "informative_groups": 17,
+        "rows_covered": 171
+      }
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.9704,
+    "t7_unsupported_name_tokens": [
+      "training"
+    ]
+  },
+  "v18_international_links": {
+    "fields_read": [
+      "INT_IDEO",
+      "INT_LOG"
+    ],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.7931,
+    "t7_unsupported_name_tokens": [
+      "links"
+    ]
+  },
+  "v19_state_sponsorship": {
+    "fields_read": [],
+    "t1_shared_with_outcome": [],
+    "t3_determined_by": [
+      {
+        "field": "year",
+        "informative_groups": 34,
+        "rows_covered": 196
+      },
+      {
+        "field": "gname",
+        "informative_groups": 17,
+        "rows_covered": 171
+      }
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.9803,
+    "t7_unsupported_name_tokens": [
+      "state",
+      "sponsorship"
+    ]
+  },
+  "v20_cross_border": {
+    "fields_read": [
+      "INT_LOG"
+    ],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.8621,
+    "t7_unsupported_name_tokens": [
+      "cross",
+      "border"
+    ]
+  },
+  "v21_ideological_motivation": {
+    "fields_read": [
+      "INT_IDEO",
+      "gname"
+    ],
+    "t1_shared_with_outcome": [],
+    "t2_branch_decides_alone": [
+      null,
+      null
+    ],
+    "t2_branch_fires": [
+      null,
+      null
+    ],
+    "t2_branches": [
+      "_safe_int(row.get('INT_IDEO', 0)) == 1",
+      "any((k in gname for k in ['islamic', 'jihad', 'terror', 'political', 'liberation', 'army', 'force', 'al-', 'hamas', 'hezbollah']))"
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.7438,
+    "t7_unsupported_name_tokens": [
+      "motivation"
+    ]
+  },
+  "v22_mass_casualty_intent": {
+    "fields_read": [
+      "nkill",
+      "nwound"
+    ],
+    "t1_shared_with_outcome": [
+      "nkill"
+    ],
+    "t2_branch_decides_alone": [
+      19,
+      0
+    ],
+    "t2_branch_fires": [
+      21,
+      2
+    ],
+    "t2_branches": [
+      "nkill + nwound > 50",
+      "agent_class == 2 and tgt_sel <= 1"
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.8966,
+    "t7_unsupported_name_tokens": [
+      "mass",
+      "casualty"
+    ]
+  },
+  "v23_propaganda_intent": {
+    "fields_read": [
+      "INT_IDEO",
+      "claimed",
+      "gname"
+    ],
+    "t1_shared_with_outcome": [],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.9557,
+    "t7_unsupported_name_tokens": [
+      "propaganda"
+    ]
+  },
+  "v24_wmd_signaling": {
+    "fields_read": [
+      "nkill",
+      "nwound"
+    ],
+    "t1_shared_with_outcome": [
+      "nkill"
+    ],
+    "t2_branch_decides_alone": [
+      3,
+      5
+    ],
+    "t2_branch_fires": [
+      3,
+      5
+    ],
+    "t2_branches": [
+      "agent_class == 2",
+      "agent_class == 1 and mc_intent == 1"
+    ],
+    "t4_distinct": 2,
+    "t4_modal_share": 0.9606,
+    "t7_unsupported_name_tokens": [
+      "wmd",
+      "signaling"
+    ]
+  }
+}

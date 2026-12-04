@@ -1,0 +1,86 @@
+{
+  "note": "counts only, and only where the record defines the flag unambiguously. T7 fires on every variable and is a reading aid, not a verdict.",
+  "n_variables": 24,
+  "flags": {
+    "T1_shares_a_field_with_the_outcome": {
+      "flagged": 2,
+      "of": 24,
+      "share": 0.0833,
+      "variables": [
+        "v22_mass_casualty_intent",
+        "v24_wmd_signaling"
+      ],
+      "discriminating": true
+    },
+    "T3_determined_by_one_source_field": {
+      "flagged": 10,
+      "of": 24,
+      "share": 0.4167,
+      "variables": [
+        "v01_agent_class",
+        "v02_delivery_complexity",
+        "v03_acquisition_difficulty",
+        "v04_weaponization_level",
+        "v13_conflict_zone",
+        "v14_region_instability",
+        "v15_campaign_attacks",
+        "v16_group_sophistication",
+        "v17_training_evidence",
+        "v19_state_sponsorship"
+      ],
+      "discriminating": true
+    },
+    "T7_name_promises_what_the_rule_never_reads": {
+      "flagged": 24,
+      "of": 24,
+      "share": 1.0,
+      "variables": [
+        "v01_agent_class",
+        "v02_delivery_complexity",
+        "v03_acquisition_difficulty",
+        "v04_weaponization_level",
+        "v05_actor_type",
+        "v06_suicide_operation",
+        "v07_team_coordination",
+        "v08_claimed_responsibility",
+        "v09_coordinated_attack",
+        "v10_target_selectivity",
+        "v11_operational_complexity",
+        "v12_civilian_targeting",
+        "v13_conflict_zone",
+        "v14_region_instability",
+        "v15_campaign_attacks",
+        "v16_group_sophistication",
+        "v17_training_evidence",
+        "v18_international_links",
+        "v19_state_sponsorship",
+        "v20_cross_border",
+        "v21_ideological_motivation",
+        "v22_mass_casualty_intent",
+        "v23_propaganda_intent",
+        "v24_wmd_signaling"
+      ],
+      "discriminating": false
+    }
+  },
+  "equivalent_variable_pairs": 7,
+  "equivalences": [
+    "v01_agent_class and v03_acquisition_difficulty are equivalent",
+    "v01_agent_class and v04_weaponization_level are equivalent",
+    "v03_acquisition_difficulty and v04_weaponization_level are equivalent",
+    "v05_actor_type determines v07_team_coordination",
+    "v05_actor_type determines v19_state_sponsorship",
+    "v16_group_sophistication determines v17_training_evidence",
+    "v16_group_sophistication determines v19_state_sponsorship"
+  ],
+  "substring_rule_counts": {
+    "agent_lbl": 3,
+    "gname": 3
+  },
+  "not_summarised": {
+    "T2": "the flagging rule is in rule_battery.py's main(), not in the record; recomputing it here would be a second implementation",
+    "T4": "needs a modal-share threshold that the record does not carry",
+    "T5": "substring rules are recorded as rule lists, not per-variable flags, and are reported as rule counts instead",
+    "T6": "not represented as a per-variable field in the record"
+  }
+}
