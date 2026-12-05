@@ -1,8 +1,8 @@
 {
   "note": "counts only; the rows are a judgement and are hand-written",
-  "ledger_sha256": "33114fa0f1e4e4bcbf8c6001c7ced3cd6cd958117760e75e1b4ae0fdf764cada",
-  "n_rows": 102,
-  "n_own_errors": 97,
+  "ledger_sha256": "ca2108be4352d6f39085f9909012e259256dfca0216d1daa1550ad913df9b75f",
+  "n_rows": 103,
+  "n_own_errors": 98,
   "n_subject": 5,
   "by_caught_by": {
     "apparatus": 28,
@@ -11,18 +11,18 @@
     "ku": 5,
     "panel": 9,
     "producer": 3,
-    "reread": 30
+    "reread": 31
   },
   "found_by_something_executable": 47,
-  "found_by_a_person_reading": 44,
+  "found_by_a_person_reading": 45,
   "found_by_an_outside_source": 6,
-  "share_executable": 0.485,
+  "share_executable": 0.48,
   "by_phase": {
     "post": {
       "executable": 39,
-      "other": 36,
-      "n": 75,
-      "share_executable": 0.52
+      "other": 37,
+      "n": 76,
+      "share_executable": 0.513
     },
     "pre": {
       "executable": 8,
@@ -35,7 +35,7 @@
     "amended": 3,
     "disclosed": 1,
     "dropped": 1,
-    "fixed": 89,
+    "fixed": 90,
     "open": 1,
     "subject": 5,
     "withdrawn": 2
